@@ -3,13 +3,13 @@
 # Bundled Electron, Vulkan and Tor libraries must not satisfy or demand system sonames.
 %global __provides_exclude_from ^/usr/lib/acira-browser/.*$
 %global __requires_exclude ^lib(ffmpeg|vk_swiftshader|vulkan|ssl|crypto|event-2\\.1)\\.so
-%global upstream_version 0.1.0-beta.14.6
-%global upstream_tag v0.1.0-beta.14.6-linux-04fd9323
-%global SHA256SUM acd7f7be08a838f9029ddb5a96748cc29be119c90d6ffa2f0d9dee0f356e660a
-%global SETUP_SHA256SUM cf19a643d7a3faac3943a85c1bbdab7d8c493932c2b76fcf216c6fe0a8b6e2b5
+%global upstream_version 0.1.0-beta.14.7
+%global upstream_tag v0.1.0-beta.14.7-linux-076f7c1d
+%global SHA256SUM 295b2c136c49ea1aead1c748959310d842fa1951b9f0eeef4a5f6e598811a83d
+%global SETUP_SHA256SUM e1158bf66a7c27bd4293b30cfe56dad7cc428d2ce5066bb1f2cf0d2c94c6a49a
 
 Name:           acira-browser
-Version:        0.1.0~beta.14.6
+Version:        0.1.0~beta.14.7
 Release:        1%{?dist}
 Summary:        Calm Electron browser with private and Tor tabs, workspaces and ad blocking
 License:        AGPL-3.0-only AND GPL-3.0-only AND MPL-2.0 AND MIT AND BSD-3-Clause AND BSD-2-Clause AND Apache-2.0 AND ISC AND CC-BY-3.0
