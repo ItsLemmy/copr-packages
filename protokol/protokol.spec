@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 %global __strip /bin/true
-%global SHA256SUM_x64 0aea2de4a316f70f73cf909df82b35e73f6b1a0d5051571d516e202165452cd8
-%global SHA256SUM_arm64 56c6a74a9ca0c7be12e4cdcdd3dacea0626c354d9eb17f9a8ed0e9967d5b8c97
+%global SHA256SUM_x64 2334dfbbef22fdd8e2dec09465e3477d88bd2301a6020170843129ac1183eb3c
+%global SHA256SUM_arm64 c51051fe73bbd14fc9225073206b9b7b2955bb10d1a84de2bf5708240e532555
 %ifarch x86_64
 %global source_file %{SOURCE0}
 %global source_sha256 %{SHA256SUM_x64}
@@ -11,7 +11,7 @@
 %endif
 
 Name:           protokol
-Version:        0.6.9.142
+Version:        0.7.0.144
 Release:        1%{?dist}
 Summary:        MIDI, OSC, Art-Net and gamepad protocol monitor
 
