@@ -1,10 +1,10 @@
 %global debug_package %{nil}
 %global __strip /bin/true
-%global upstream_version 0.2.50
-%global SHA256SUM 4bd6e530e59e83f88de5a9b36ad9b6fd708c75115bd8d53ec093c142c7457bab
+%global upstream_version 0.2.51-nightly.1
+%global SHA256SUM 73576bfeccccc751edb4b77520c99e3fbb1885b32802b14f2df042ffff6772e8
 
 Name:           ardia
-Version:        0.2.50
+Version:        0.2.51~nightly.1
 Release:        1%{?dist}
 Summary:        Chromium browser with a sidebar and built-in ad blocking
 License:        GPL-3.0-only AND Apache-2.0 AND BSD-3-Clause AND MIT
