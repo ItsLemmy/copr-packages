@@ -1,5 +1,8 @@
 %global debug_package %{nil}
 %global __strip /bin/true
+# Bundled Chromium libs are private; Qt is only needed by optional shims.
+%global __provides_exclude_from ^/usr/lib/ardia/.*$
+%global __requires_exclude ^libQt[56]
 %global upstream_version 0.2.51-nightly.4
 %global SHA256SUM b6f444b85161deb92425909eae62701cbb81b116ed36f9d8f9f39e3e23ee19b2
 
