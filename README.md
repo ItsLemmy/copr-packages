@@ -93,6 +93,24 @@ selects the newest stable release with `ilo-linux-x86_64.flatpak`, verifies its
 GitHub SHA256 digest, updates the spec and triggers `ilo` in `lemmy/favorites`.
 Configure that COPR package to build from `ilo/ilo.spec` on the default branch.
 
+## woven
+
+```sh
+sudo dnf install woven
+```
+
+Repackages [woven's](https://github.com/tielemans-dev/woven) (ilo's successor)
+upstream Linux x86_64 nightly Flatpak bundle into `/usr/lib/woven` with its
+desktop entry, icon, AppStream metadata and enterprise policy path
+(`/etc/woven/policies`), using Chromium's native namespace sandbox. Nothing is
+compiled. Launch with `woven`. Updates arrive through DNF.
+
+The workflow checks every 6 hours at minute 13 and supports manual runs. It
+selects the newest `vX.Y.Z-nightly.N` release with `woven-linux-x86_64-N.flatpak`,
+verifies its GitHub SHA256 digest, updates the spec and triggers `woven` in
+`lemmy/favorites`. RPM versions use `~` for the nightly suffix. Configure that
+COPR package to build from `woven/woven.spec` on the default branch.
+
 ## Protokol
 
 ```sh
