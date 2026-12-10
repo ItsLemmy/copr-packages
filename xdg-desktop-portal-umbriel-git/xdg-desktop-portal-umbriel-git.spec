@@ -63,6 +63,7 @@ picker.
 %doc README.md
 %{_libexecdir}/xdg-desktop-portal-umbriel
 %{_libexecdir}/umbriel-share-picker
+%{_bindir}/umbriel-global-shortcuts-editor
 %{_datadir}/xdg-desktop-portal-umbriel/
 %{_datadir}/xdg-desktop-portal/portals/umbriel.portal
 %{_datadir}/xdg-desktop-portal/umbriel-portals.conf

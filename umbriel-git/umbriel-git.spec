@@ -22,8 +22,7 @@ BuildRequires:  pkgconfig(lcms2)
 BuildRequires:  pkgconfig(libdisplay-info) >= 0.3.0
 BuildRequires:  pkgconfig(libdrm) >= 2.4.129
 BuildRequires:  pkgconfig(libeis-1.0) >= 1.3
-BuildRequires:  pkgconfig(libinput) >= 1.27
-BuildRequires:  pkgconfig(libsystemd) >= 243
+BuildRequires:  pkgconfig(libinput) >= 1.29
 BuildRequires:  pkgconfig(libudev)
 BuildRequires:  pkgconfig(pangocairo)
 BuildRequires:  pkgconfig(pixman-1) >= 0.43.0
@@ -47,7 +46,7 @@ Umbriel is a Wayland compositor designed for daily use, with scrolling, dwindle,
 %autosetup -n umbriel-@COMMIT@
 
 %build
-%meson -Dtests=disabled
+%meson -Dtests=disabled -Dharness=disabled
 %meson_build
 
 %install
