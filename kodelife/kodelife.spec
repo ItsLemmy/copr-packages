@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 %global __strip /bin/true
-%global SHA256SUM_x64 0aa3617d44e7e909d4cd213f5ea0c228e1586f0522dc470fa59ada22b312fc93
-%global SHA256SUM_arm64 8a7be44ecbb52eb957f24e2e259a1f437d40e3cb8e66673e0da8bd329f47cffb
+%global SHA256SUM_x64 02f2125344cbcf8beb8fdeeadf2597962742f51181fe4144ba5395d18b7786a6
+%global SHA256SUM_arm64 b1b3e890f356d20cd4d2c7b64f0a9a50168ad1532708c757179f13ca388d271b
 %ifarch x86_64
 %global source_file %{SOURCE0}
 %global source_sha256 %{SHA256SUM_x64}
@@ -11,7 +11,7 @@
 %endif
 
 Name:           kodelife
-Version:        1.3.1.217
+Version:        1.3.1.218
 Release:        1%{?dist}
 Summary:        Real-time GPU shader editor
 
