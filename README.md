@@ -22,25 +22,6 @@ These workflows use the existing `COPR_CONFIG` repository secret. Each COPR
 package must build from this repository's default branch using its spec.
 GitHub Actions must be allowed to push to that branch.
 
-## Ardia
-
-```sh
-sudo dnf install ardia
-```
-
-Repackages [Ardia's](https://github.com/ardia-browser/ardia) upstream Linux
-x86_64 browser, including nightly prereleases, with its desktop entry, icon,
-password reauthentication policy, upstream documentation and Chromium sandbox helper. Launch with
-`ardia`. The package does not change the default browser or disable the sandbox.
-
-The workflow checks every 6 hours at 00:53, 06:53, 12:53 and 18:53 UTC and supports manual runs. It selects
-the newest published versioned release with a Linux `.deb`, verifies its
-GitHub SHA256 digest, updates the pinned spec and triggers `ardia` in
-`lemmy/favorites` using `COPR_CONFIG`. RPM versions use `~` for prereleases.
-Configure that COPR package to build from `ardia/ardia.spec` on this
-repository's default branch. Checks build only when the newest release
-differs from the latest successful COPR build.
-
 ## Compass
 
 ```sh
@@ -56,25 +37,6 @@ supports manual runs. It selects the newest published release with a Linux
 `.tar.xz` (most upstream builds have none), verifies its GitHub SHA256 digest,
 updates the spec and triggers `compass` in `lemmy/favorites`. Configure that
 COPR package to build from `compass/compass.spec` on the default branch.
-
-## Acira Browser
-
-```sh
-sudo dnf install acira-browser
-```
-
-Repackages [Acira's](https://acirabrowser.com) upstream Linux x86_64 AppImage
-(beta channel; Insiders builds are skipped) into `/usr/lib/acira-browser` with its
-desktop entry, icon, password reauthentication polkit policy and the setuid
-Chromium sandbox helper. Launch with `acira-browser`. Acira's self-updater only
-works inside the AppImage, so it stays inactive; updates arrive through DNF.
-
-The workflow checks every 6 hours at minute 13 and supports manual runs. It
-selects the newest `v<version>-linux-<commit>` release with an AppImage and setup
-files, verifies their GitHub SHA256 digests, updates the spec and triggers
-`acira-browser` in `lemmy/favorites`. RPM versions use `~` for the beta suffix.
-Configure that COPR package to build from `acira-browser/acira-browser.spec` on
-the default branch.
 
 ## woven
 

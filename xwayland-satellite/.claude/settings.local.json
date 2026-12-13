@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -sf \"https://copr.fedorainfracloud.org/api_3/build/list?ownername=lemmy&projectname=favorites&packagename=xwayland-satellite&limit=3\")",
+      "Bash(gh run *)",
+      "Bash(curl -sf \"https://copr.fedorainfracloud.org/api_3/build/list?ownername=lemmy&projectname=favorites&packagename=xwayland-satellite&limit=5\")",
+      "Bash(curl -sf \"https://copr.fedorainfracloud.org/api_3/build/10438503\")",
+      "Bash(rpmspec --parse xwayland-satellite.spec)",
+      "WebFetch(domain:download.copr.fedorainfracloud.org)",
+      "Bash(curl -sf \"https://copr.fedorainfracloud.org/api_3/build/10438527\")",
+      "Bash(curl -sf \"https://copr.fedorainfracloud.org/api_3/package?ownername=lemmy&projectname=favorites&packagename=xwayland-satellite\")"
+    ]
+  }
+}
