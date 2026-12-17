@@ -3,11 +3,11 @@
 # Bundled Chromium libs are private; Qt is only needed by optional shims.
 %global __provides_exclude_from ^/usr/lib/ardia/.*$
 %global __requires_exclude ^libQt[56]
-%global upstream_version 0.2.52-nightly.4
-%global SHA256SUM 503e0a0f6c963d81c01de7553c68036fbc829d8c23d25b89e6e33c1e4702b3a0
+%global upstream_version 0.2.52-nightly.5
+%global SHA256SUM afc3c0ed9b3c2cac44d8ad45b124aa0024ec75497291e8a305beb08539cecd0d
 
 Name:           ardia
-Version:        0.2.52~nightly.4
+Version:        0.2.52~nightly.5
 Release:        1%{?dist}
 Summary:        Chromium browser with a sidebar and built-in ad blocking
 License:        GPL-3.0-only AND Apache-2.0 AND BSD-3-Clause AND MIT
