@@ -29,17 +29,32 @@ sudo dnf install ardia
 ```
 
 Repackages [Ardia's](https://github.com/ardia-browser/ardia) upstream Linux
-x86_64 browser, including nightly prereleases, with its desktop entry, icon,
+x86_64 browser, stable releases only, with its desktop entry, icon,
 password reauthentication policy, upstream documentation and Chromium sandbox helper. Launch with
 `ardia`. The package does not change the default browser or disable the sandbox.
 
 The workflow checks every 6 hours at 00:53, 06:53, 12:53 and 18:53 UTC and supports manual runs. It selects
-the newest published versioned release with a Linux `.deb`, verifies its
+the newest published `v<major>.<minor>.<patch>` release with a Linux `.deb`, verifies its
 GitHub SHA256 digest, updates the pinned spec and triggers `ardia` in
-`lemmy/favorites` using `COPR_CONFIG`. RPM versions use `~` for prereleases.
+`lemmy/favorites` using `COPR_CONFIG`.
 Configure that COPR package to build from `ardia/ardia.spec` on this
 repository's default branch. Checks build only when the newest release
 differs from the latest successful COPR build.
+
+## Ardia Nightly
+
+```sh
+sudo dnf install ardia-nightly
+```
+
+The same repackaging as `ardia`, but it follows the newest release, nightly or
+stable. It conflicts with `ardia` because both install to `/usr/lib/ardia`;
+switch with `sudo dnf swap ardia ardia-nightly` (or the reverse). RPM versions
+use `~` for prereleases, so a nightly sorts before its stable release.
+
+The workflow checks every 6 hours at minute 23 and supports manual runs, and
+triggers `ardia-nightly` in `lemmy/favorites`. Configure that COPR package to
+build from `ardia-nightly/ardia-nightly.spec` on the default branch.
 
 ## Compass
 

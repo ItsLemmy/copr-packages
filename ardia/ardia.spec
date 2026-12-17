@@ -3,11 +3,11 @@
 # Bundled Chromium libs are private; Qt is only needed by optional shims.
 %global __provides_exclude_from ^/usr/lib/ardia/.*$
 %global __requires_exclude ^libQt[56]
-%global upstream_version 0.2.52-nightly.5
-%global SHA256SUM afc3c0ed9b3c2cac44d8ad45b124aa0024ec75497291e8a305beb08539cecd0d
+%global upstream_version 0.2.51
+%global SHA256SUM d3da3ed0809d3bd50cfc192069246a90842d68acd36a00168048cbf5c21e4a6b
 
 Name:           ardia
-Version:        0.2.52~nightly.5
+Version:        0.2.51
 Release:        1%{?dist}
 Summary:        Chromium browser with a sidebar and built-in ad blocking
 License:        GPL-3.0-only AND Apache-2.0 AND BSD-3-Clause AND MIT
@@ -17,6 +17,8 @@ Source1:        https://raw.githubusercontent.com/ardia-browser/ardia/v%{upstrea
 Source2:        https://raw.githubusercontent.com/ardia-browser/ardia/v%{upstream_version}/LICENSE.Apache-2.0
 Source3:        https://raw.githubusercontent.com/ardia-browser/ardia/v%{upstream_version}/NOTICE
 ExclusiveArch:  x86_64
+# Both install upstream's fixed paths (/usr/lib/ardia, /usr/bin/ardia).
+Conflicts:      ardia-nightly
 BuildRequires:  binutils
 BuildRequires:  tar
 BuildRequires:  xz
@@ -40,7 +42,7 @@ Recommends:     hicolor-icon-theme
 %description
 Ardia combines a sidebar interface, split views and built-in ad and tracker
 blocking with a Chromium engine. This package installs the upstream Linux
-binary, including nightly releases, without disabling Chromium's sandbox.
+binary from stable releases, without disabling Chromium's sandbox.
 
 %prep
 %setup -q -c -T
