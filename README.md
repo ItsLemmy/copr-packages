@@ -212,6 +212,22 @@ pinned spec, and triggers the `lapce` COPR build if that version has not built
 successfully. Configure the COPR package to build `lapce/lapce.spec` from
 this repository's default branch using the existing `COPR_CONFIG` secret.
 
+## Winc
+
+```sh
+sudo dnf install winc
+```
+
+Repackages [Winc's](https://github.com/DEEIX-AI/Winc) stable Linux x86_64 RPM,
+a Rust code editor, with its desktop entries, icons, `.winc` project MIME type
+and Dolphin and Nemo "Open in Winc" actions. Winc may announce new versions,
+but updates arrive through DNF.
+
+The workflow checks stable releases daily at 05:37 UTC and supports manual
+runs. It verifies the RPM against GitHub's SHA-256 digest, updates the pinned
+spec, and triggers `winc` in `lemmy/favorites` using `COPR_CONFIG`. Configure
+that COPR package to build from `winc/winc.spec` on the default branch.
+
 ## TUIOS
 
 ```sh
