@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           gitcomet
-Version:    0.3.6
+Version:    0.4.0
 Release:    1%{?dist}
 Summary:        A fast Git UI built in Rust with GPUI
 
