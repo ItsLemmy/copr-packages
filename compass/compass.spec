@@ -1,9 +1,9 @@
 %global debug_package %{nil}
 %global __strip /bin/true
-%global SHA256SUM 450f58011911cdadc4eb9338404970ae04a1ef5afef81e417ab338a65e5975b7
+%global SHA256SUM 5f6fd9b298a189440b5879061ce716ffdab4079c7a2f223e6150374d1c791911
 
 Name:           compass
-Version:        20261222.2244
+Version:        20261225.0216
 Release:        1%{?dist}
 Summary:        Chromium browser with a sidebar of spaces and account-free sync
 License:        BSD-3-Clause
