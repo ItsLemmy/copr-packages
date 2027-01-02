@@ -1,9 +1,9 @@
 %global debug_package %{nil}
 %global __strip /bin/true
-%global SHA256SUM 02b9515e0f1d1eb042fba11966055d52e3d94c48c82a11e0c091af22d294a08b
+%global SHA256SUM 3d8ea5aec676dcebbf4e548dd214e6fe32ab09f989197d53ba0adf888a0513db
 
 Name:           winc
-Version:        0.4.0
+Version:        0.4.408
 Release:        1%{?dist}
 Summary:        Lightweight desktop code editor written in Rust
 
